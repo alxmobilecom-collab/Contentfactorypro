@@ -1,0 +1,9 @@
+
+{
+  "name": "Content Factory Pro | Контент Завод Pro",
+  "description": "Real Distract Deconstruct - Professional AI tool for viral content analysis and reconstruction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контент Завод Pro | Content Factory Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+        }
+        .glass {
+            background: rgba(20, 20, 20, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #e11d48, #9f1239);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .brand-red {
+            color: #bd1e06;
+        }
+        .bg-brand-red {
+            background-color: #bd1e06;
+        }
+        .border-brand-red {
+            border-color: #bd1e06;
+        }
+        @keyframes industrial-pulse {
+            0% { box-shadow: 0 0 0 0 rgba(189, 30, 6, 0.4); }
+            70% { box-shadow: 0 0 0 15px rgba(189, 30, 6, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(189, 30, 6, 0); }
+        }
+        .pulse-red {
+            animation: industrial-pulse 2s infinite;
+        }
+        @keyframes clock-spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .animate-clock-hand {
+            transform-origin: 12px 12px;
+            animation: clock-spin 1.5s linear infinite;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
